@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-ManagemApplication<managem>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.managem.ManagemApplication",
+      "projectName": "managem",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
